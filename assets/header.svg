@@ -91,16 +91,16 @@
 
   <!-- Status pill -->
   <g transform="translate(64, 54)">
-    <rect width="166" height="26" rx="13" fill="#1B142E" stroke="#352757" stroke-width="1" />
+    <rect width="174" height="26" rx="13" fill="#1B142E" stroke="#352757" stroke-width="1" />
     <circle cx="16" cy="13" r="4" fill="#A78BFA" class="pulse" />
-    <text x="30" y="17" class="tag">AVAILABLE TO BUILD</text>
+    <text x="30" y="17" class="tag">LEARNING &amp; BUILDING</text>
   </g>
 
   <!-- Main Heading (İsmini buradan değiştirebilirsin) -->
   <text x="64" y="132" class="title" fill="url(#nameGrad)">Merhaba, ben Alperen</text>
 
   <!-- Subtitle (Unvanını / kısa özetini buradan değiştirebilirsin) -->
-  <text x="64" y="166" class="subtitle">Web Developer  ·  Minimalist Interfaces  ·  alperenk.com</text>
+  <text x="64" y="166" class="subtitle">Bilgi Güvenliği Öğrencisi  ·  OMÜSİBER  ·  Pusulio</text>
 
   <!-- Bottom subtle accent line -->
   <rect x="64" y="192" width="120" height="2.5" rx="1.25" fill="#8B5CF6" />

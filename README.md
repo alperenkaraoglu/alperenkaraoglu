@@ -24,12 +24,12 @@
 
 ### `01` · Hakkımda
 
-Temiz mimari, sade kullanıcı arayüzleri ve sürdürülebilir yazılımlar geliştirmeye odaklanan bir yazılım geliştiriciyim.
+Ondokuz Mayıs Üniversitesi'nde **Bilgi Güvenliği Teknolojisi** 2. sınıf öğrencisiyim. Öğrenmeye açık, planlama yapmayı, insanları bir araya getirip harekete geçirmeyi ve fikirleri çalışan projelere dönüştürmeyi seviyorum.
 
-- **Portfolyo:** [alperenk.com](https://alperenk.com)
-- **Şu an üzerinde çalışıyorum:** Modern web arayüzleri, dashboard'lar ve üretkenlik araçları
-- **İlgi alanlarım:** Web Geliştirme, UI/UX Tasarımı, Temiz ve Minimalist Arayüzler
-- **İletişim:** Yeni projeler ve iş birlikleri için bana [LinkedIn](https://www.linkedin.com/in/alperenka/) üzerinden ulaşabilirsin
+- **Topluluk:** **OMÜSİBER** topluluğunun başkanıyım; siber güvenlik alanında etkinlikler, eğitimler ve birlikte üretme ortamları oluşturuyoruz.
+- **Ürün & Girişim:** Siber güvenlik eğitimi odaklı **Pusulio** girişiminde ürün tarafıyla ilgileniyorum.
+- **Siber Güvenlik:** Web güvenliği, **CTI** ve **OSINT** alanlarına ilgi duyuyor; bu konularda düzenli olarak öğrenip pratik yapıyorum.
+- **Portfolyo & İletişim:** Çalışmalarıma [alperenk.com](https://alperenk.com) üzerinden göz atabilir, sohbet etmek ya da yeni fikirler üzerine konuşmak için [LinkedIn](https://www.linkedin.com/in/alperenka/) üzerinden ulaşabilirsin.
 
 <br />
 
@@ -37,43 +37,30 @@ Temiz mimari, sade kullanıcı arayüzleri ve sürdürülebilir yazılımlar gel
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </div>
 
-### `02` · Teknolojiler & Araçlar
+### `02` · İlgilendiğim Alanlar & Araçlar
 
 <table>
   <tr>
-    <td width="160"><strong>Diller</strong></td>
+    <td width="170"><strong>Siber Güvenlik</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/TypeScript-141022?style=flat-square&logo=typescript&logoColor=a78bfa" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Web_G%C3%BCvenli%C4%9Fi-141022?style=flat-square&logo=owasp&logoColor=c4b5fd" alt="Web Güvenliği" />
+      <img src="https://img.shields.io/badge/CTI-141022?style=flat-square&logo=shield&logoColor=c4b5fd" alt="CTI" />
+      <img src="https://img.shields.io/badge/OSINT-141022?style=flat-square&logo=searxng&logoColor=c4b5fd" alt="OSINT" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Geliştirme</strong></td>
+    <td>
       <img src="https://img.shields.io/badge/JavaScript-141022?style=flat-square&logo=javascript&logoColor=a78bfa" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/HTML5-141022?style=flat-square&logo=html5&logoColor=a78bfa" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-141022?style=flat-square&logo=css3&logoColor=a78bfa" alt="CSS3" />
       <img src="https://img.shields.io/badge/Python-141022?style=flat-square&logo=python&logoColor=a78bfa" alt="Python" />
-      <img src="https://img.shields.io/badge/C%23-141022?style=flat-square&logo=sharp&logoColor=a78bfa" alt="C#" />
-      <img src="https://img.shields.io/badge/SQL-141022?style=flat-square&logo=postgresql&logoColor=a78bfa" alt="SQL" />
     </td>
   </tr>
   <tr>
-    <td><strong>Frontend</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-141022?style=flat-square&logo=react&logoColor=c4b5fd" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-141022?style=flat-square&logo=nextdotjs&logoColor=c4b5fd" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-141022?style=flat-square&logo=tailwindcss&logoColor=c4b5fd" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/HTML5-141022?style=flat-square&logo=html5&logoColor=c4b5fd" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-141022?style=flat-square&logo=css3&logoColor=c4b5fd" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend & DB</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-141022?style=flat-square&logo=nodedotjs&logoColor=a78bfa" alt="Node.js" />
-      <img src="https://img.shields.io/badge/PostgreSQL-141022?style=flat-square&logo=postgresql&logoColor=a78bfa" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MongoDB-141022?style=flat-square&logo=mongodb&logoColor=a78bfa" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/Redis-141022?style=flat-square&logo=redis&logoColor=a78bfa" alt="Redis" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Araçlar & DevOps</strong></td>
+    <td><strong>Ürün &amp; Araçlar</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Git-141022?style=flat-square&logo=git&logoColor=c4b5fd" alt="Git" />
-      <img src="https://img.shields.io/badge/Docker-141022?style=flat-square&logo=docker&logoColor=c4b5fd" alt="Docker" />
       <img src="https://img.shields.io/badge/Linux-141022?style=flat-square&logo=linux&logoColor=c4b5fd" alt="Linux" />
       <img src="https://img.shields.io/badge/Figma-141022?style=flat-square&logo=figma&logoColor=c4b5fd" alt="Figma" />
       <img src="https://img.shields.io/badge/VS_Code-141022?style=flat-square&logo=visualstudiocode&logoColor=c4b5fd" alt="VS Code" />
