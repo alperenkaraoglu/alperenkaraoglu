@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Alperen - Minimalist Dark Purple Header" width="100%" />
+  <img src="./assets/header.svg?v=2" alt="Alperen - Minimalist Dark Purple Header" width="100%" />
 </div>
 
 <br />
@@ -117,5 +117,5 @@ Ondokuz Mayıs Üniversitesi'nde **Bilgi Güvenliği Teknolojisi** 2. sınıf ö
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+  <img src="./assets/footer.svg?v=2" alt="Footer" width="100%" />
 </div>
