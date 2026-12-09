@@ -92,12 +92,12 @@ Temiz mimari, sade kullanıcı arayüzleri ve sürdürülebilir yazılımlar gel
 <div align="center">
   <img
     height="168"
-    src="https://github-readme-stats.vercel.app/api?username=alperenkaraoglu&show_icons=true&hide_border=false&bg_color=0d0b14&title_color=c4b5fd&text_color=e2e8f0&icon_color=a78bfa&border_color=2a2142&border_radius=12"
+    src="https://github-readme-stats-fast.vercel.app/api?username=alperenkaraoglu&show_icons=true&hide_border=false&bg_color=0d0b14&title_color=c4b5fd&text_color=e2e8f0&icon_color=a78bfa&border_color=2a2142&border_radius=12"
     alt="GitHub Stats"
   />
   <img
     height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=alperenkaraoglu&layout=compact&hide_border=false&bg_color=0d0b14&title_color=c4b5fd&text_color=e2e8f0&border_color=2a2142&border_radius=12"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=alperenkaraoglu&layout=compact&hide_border=false&bg_color=0d0b14&title_color=c4b5fd&text_color=e2e8f0&border_color=2a2142&border_radius=12"
     alt="Top Languages"
   />
 </div>
