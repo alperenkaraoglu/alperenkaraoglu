@@ -1,0 +1,28 @@
+<svg width="472" height="104" viewBox="0 0 472 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="liTitle liDesc">
+  <title id="liTitle">linkedin.com/in/alperenka — Network &amp; Contact</title>
+  <desc id="liDesc">Link card to Alperen Karaoğlu on LinkedIn for events, security communities, and project collaboration.</desc>
+
+  <style>
+    .sans { font-family: 'Helvetica Neue', Helvetica, Inter, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    .lbl { font-size: 13px; letter-spacing: 0.06em; fill: #a395bf; }
+    .title { font-size: 20px; font-weight: 600; letter-spacing: -0.015em; fill: #f3ecff; }
+    .sub { font-size: 13.5px; font-weight: 400; fill: #a395bf; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="471" height="103" rx="2" fill="#090612" stroke="#311f54" stroke-width="1" />
+  <path d="M 0.5 8.5 V 0.5 H 8.5 M 463.5 103.5 H 471.5 V 95.5" stroke="#311f54" stroke-width="1" fill="none" />
+
+  <!-- Subtle right crosshair telemetry -->
+  <g aria-hidden="true" opacity="0.7">
+    <line x1="364" y1="52" x2="392" y2="52" stroke="#311f54" stroke-width="1" />
+    <line x1="378" y1="38" x2="378" y2="66" stroke="#311f54" stroke-width="1" />
+    <rect x="374" y="48" width="8" height="8" fill="#090612" stroke="#311f54" stroke-width="1" />
+  </g>
+
+  <text x="24" y="30" class="mono lbl">00 // NETWORK &amp; CONTACT</text>
+  <text x="24" y="60" class="sans title">linkedin.com/in/alperenka</text>
+  <text x="24" y="84" class="sans sub">Events, security communities &amp; project collaboration</text>
+
+  <rect x="412" y="34" width="36" height="36" rx="2" fill="#130d22" stroke="#311f54" stroke-width="1" /><path d="M 425.5 56.5 L 434.5 47.5 M 428.5 47.5 H 434.5 V 53.5" fill="none" stroke="#d8b4fe" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" />
+</svg>

@@ -1,0 +1,144 @@
+<svg width="960" height="316" viewBox="0 0 960 316" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">alperen karaoğlu. — Information Security Student &amp; Software Developer</title>
+  <desc id="heroDesc">Dark purple editorial GitHub profile header featuring websitey2k-style contour tracking on the right stage and three summary columns for OMÜSİBER, Pusulio, and security focus.</desc>
+
+  <defs>
+    <clipPath id="stageClip">
+      <rect x="555" y="38" width="395" height="196" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Helvetica Neue', Helvetica, Inter, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    .hud-top { font-size: 13.5px; letter-spacing: 0.08em; }
+    .hud-tag { font-size: 12px; letter-spacing: 0.07em; }
+    .display { font-size: 54px; font-style: italic; font-weight: 400; letter-spacing: -0.025em; }
+    .role { font-size: 17px; font-weight: 600; fill: #f3ecff; }
+    .bio { font-size: 14.5px; font-weight: 400; fill: #d4cae8; }
+    .col-lbl { font-size: 13px; letter-spacing: 0.07em; fill: #d8b4fe; }
+    .col-val { font-size: 15px; font-weight: 600; fill: #f3ecff; }
+
+    .spin-cw { animation: spinCW 128s linear infinite; }
+    .spin-ccw { animation: spinCCW 173s linear infinite; }
+    .dash-scan { animation: dashMove 12s linear infinite; }
+    .dash-scan-rev { animation: dashMoveRev 15s linear infinite; }
+    .node-pulse { animation: nodePulse 5.5s ease-in-out infinite; }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(-360deg); }
+    }
+    @keyframes dashMove {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -112; }
+    }
+    @keyframes dashMoveRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 96; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .spin-cw, .spin-ccw, .dash-scan, .dash-scan-rev, .node-pulse {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="959" height="315" rx="2" fill="#090612" stroke="#311f54" stroke-width="1" />
+
+  <!-- Corner registration ticks -->
+  <path d="M 0.5 10.5 V 0.5 H 10.5 M 949.5 0.5 H 959.5 V 10.5 M 0.5 305.5 V 315.5 H 10.5 M 949.5 315.5 H 959.5 V 305.5" stroke="#b86bff" stroke-opacity="0.5" stroke-width="1" fill="none" />
+
+  <!-- Top HUD Row -->
+  <text x="40" y="32" class="mono hud-top">
+    <tspan fill="#d8b4fe">01 // PROFILE</tspan>
+    <tspan dx="16" fill="#a395bf">SAMSUN, TR · OMÜ BGT</tspan>
+  </text>
+  <text x="920" y="32" text-anchor="end" class="mono hud-top" fill="#a395bf">@alperenkaraoglu</text>
+
+  <!-- Right CV Contour-Tracking Stage (strictly clipped from left text and bottom bar) -->
+  <g clip-path="url(#stageClip)" aria-hidden="true">
+    <!-- Perimeter triangulation -->
+    <g>
+      <line x1="578" y1="72" x2="742" y2="48" stroke="#311f54" stroke-width="1" stroke-opacity="0.65" />
+      <line x1="742" y1="48" x2="924" y2="68" stroke="#311f54" stroke-width="1" stroke-opacity="0.65" />
+      <line x1="924" y1="68" x2="916" y2="218" stroke="#311f54" stroke-width="1" stroke-opacity="0.65" />
+      <line x1="916" y1="218" x2="606" y2="224" stroke="#311f54" stroke-width="1" stroke-opacity="0.65" />
+      <line x1="606" y1="224" x2="578" y2="72" stroke="#311f54" stroke-width="1" stroke-opacity="0.65" />
+      <line x1="742" y1="48" x2="606" y2="224" stroke="#311f54" stroke-width="1" stroke-opacity="0.65" />
+      <line x1="742" y1="48" x2="916" y2="218" stroke="#311f54" stroke-width="1" stroke-opacity="0.65" />
+      <g class="node-pulse" style="animation-delay: 0s"><line x1="571.5" y1="72" x2="574.5" y2="72" stroke="#311f54" stroke-width="1" /><line x1="581.5" y1="72" x2="584.5" y2="72" stroke="#311f54" stroke-width="1" /><line x1="578" y1="65.5" x2="578" y2="68.5" stroke="#311f54" stroke-width="1" /><line x1="578" y1="75.5" x2="578" y2="78.5" stroke="#311f54" stroke-width="1" /><rect x="575.5" y="69.5" width="5" height="5" fill="none" stroke="#a395bf" stroke-width="1" /></g>
+      <g class="node-pulse" style="animation-delay: 1.1s"><line x1="735.5" y1="48" x2="738.5" y2="48" stroke="#311f54" stroke-width="1" /><line x1="745.5" y1="48" x2="748.5" y2="48" stroke="#311f54" stroke-width="1" /><line x1="742" y1="41.5" x2="742" y2="44.5" stroke="#311f54" stroke-width="1" /><line x1="742" y1="51.5" x2="742" y2="54.5" stroke="#311f54" stroke-width="1" /><rect x="739.5" y="45.5" width="5" height="5" fill="none" stroke="#a395bf" stroke-width="1" /></g>
+      <g class="node-pulse" style="animation-delay: 2.2s"><line x1="917.5" y1="68" x2="920.5" y2="68" stroke="#311f54" stroke-width="1" /><line x1="927.5" y1="68" x2="930.5" y2="68" stroke="#311f54" stroke-width="1" /><line x1="924" y1="61.5" x2="924" y2="64.5" stroke="#311f54" stroke-width="1" /><line x1="924" y1="71.5" x2="924" y2="74.5" stroke="#311f54" stroke-width="1" /><rect x="921.5" y="65.5" width="5" height="5" fill="none" stroke="#a395bf" stroke-width="1" /></g>
+      <g class="node-pulse" style="animation-delay: 0.7s"><line x1="909.5" y1="218" x2="912.5" y2="218" stroke="#311f54" stroke-width="1" /><line x1="919.5" y1="218" x2="922.5" y2="218" stroke="#311f54" stroke-width="1" /><line x1="916" y1="211.5" x2="916" y2="214.5" stroke="#311f54" stroke-width="1" /><line x1="916" y1="221.5" x2="916" y2="224.5" stroke="#311f54" stroke-width="1" /><rect x="913.5" y="215.5" width="5" height="5" fill="none" stroke="#a395bf" stroke-width="1" /></g>
+      <g class="node-pulse" style="animation-delay: 1.7s"><line x1="599.5" y1="224" x2="602.5" y2="224" stroke="#311f54" stroke-width="1" /><line x1="609.5" y1="224" x2="612.5" y2="224" stroke="#311f54" stroke-width="1" /><line x1="606" y1="217.5" x2="606" y2="220.5" stroke="#311f54" stroke-width="1" /><line x1="606" y1="227.5" x2="606" y2="230.5" stroke="#311f54" stroke-width="1" /><rect x="603.5" y="221.5" width="5" height="5" fill="none" stroke="#a395bf" stroke-width="1" /></g>
+    </g>
+
+    <!-- TRK_01 // STAR_A -->
+    <path d="M 590 66 V 54 H 602 M 764 54 H 776 V 66 M 590 206 V 218 H 602 M 764 218 H 776 V 206" fill="none" stroke="#a395bf" stroke-opacity="0.45" stroke-width="1" />
+    <text x="590" y="48" class="mono hud-tag" fill="#a395bf" fill-opacity="0.7">TRK_01 // STAR_A</text>
+    <g transform="translate(683.0, 136.0)">
+      <g class="spin-cw">
+        <polygon class="dash-scan" points="42.85,-69.19 10.03,-38.44 -93.0,-40.36 -92.09,-34.59 -10.03,4.48 -37.39,58.3 -38.3,73.03 -31.01,72.39 45.59,30.75 92.09,42.92 92.09,36.52 78.42,28.83 79.33,19.22 70.22,2.56 78.42,-8.33 92.09,-12.17 92.09,-21.78 64.73,-20.5 58.35,-23.7 50.15,-45.48 40.12,-51.89 45.59,-62.78" fill="none" stroke="#b86bff" stroke-opacity="0.55" stroke-width="1.15" stroke-dasharray="6 8" />
+        <rect x="40.85" y="-71.19" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="-95.0" y="-42.36" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="-12.03" y="2.48" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="-40.3" y="71.03" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="43.59" y="28.75" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="90.09" y="34.52" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="77.33" y="17.22" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="76.42" y="-10.33" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="90.09" y="-23.78" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="56.35" y="-25.7" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+        <rect x="38.12" y="-53.89" width="4" height="4" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="1" />
+      </g>
+    </g>
+
+    <!-- TRK_02 // POLY -->
+    <path d="M 798 106 V 96 H 808 M 904 96 H 914 V 106 M 798 202 V 212 H 808 M 904 212 H 914 V 202" fill="none" stroke="#a395bf" stroke-opacity="0.42" stroke-width="1" />
+    <text x="798" y="90" class="mono hud-tag" fill="#a395bf" fill-opacity="0.7">TRK_02 // POLY</text>
+    <g transform="translate(856.0, 154.0)">
+      <g class="spin-ccw">
+        <polygon class="dash-scan-rev" points="13.6,-35.9 -24.01,-27.16 -28.1,-24.39 -32.62,10.13 -15.4,33.14 -11.79,35.9 24.01,29.46 29.45,25.78 27.19,-9.66 17.21,-33.14" fill="none" stroke="#d8b4fe" stroke-opacity="0.42" stroke-width="1.1" stroke-dasharray="5 7" />
+        <rect x="11.85" y="-37.65" width="3.5" height="3.5" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.65" stroke-width="1" />
+        <rect x="-29.85" y="-26.14" width="3.5" height="3.5" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.65" stroke-width="1" />
+        <rect x="-17.15" y="31.39" width="3.5" height="3.5" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.65" stroke-width="1" />
+        <rect x="22.26" y="27.71" width="3.5" height="3.5" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.65" stroke-width="1" />
+        <rect x="25.44" y="-11.41" width="3.5" height="3.5" fill="#090612" stroke="#d8b4fe" stroke-opacity="0.65" stroke-width="1" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Left Editorial Keep-Out Zone -->
+  <text x="40" y="108" class="sans display">
+    <tspan fill="#f3ecff">alperen</tspan><tspan fill="#d8b4fe"> karaoğlu.</tspan>
+  </text>
+  <text x="40" y="148" class="sans role">Information Security Student &amp; Software Developer</text>
+  <text x="40" y="178" class="sans bio">Exploring web security, CTI, OSINT, and system fundamentals —</text>
+  <text x="40" y="201" class="sans bio">channeling curiosity into practical scripts and software projects.</text>
+
+  <!-- Bottom 3-Column Architectural Index Bar -->
+  <rect x="1" y="238" width="958" height="76.5" fill="#130d22" />
+  <line x1="1" y1="238" x2="959" y2="238" stroke="#311f54" stroke-width="1" />
+  <line x1="320" y1="238" x2="320" y2="315" stroke="#23153d" stroke-width="1" />
+  <line x1="640" y1="238" x2="640" y2="315" stroke="#23153d" stroke-width="1" />
+
+  <text x="40" y="266" class="mono col-lbl">01 / COMMUNITY</text>
+  <text x="40" y="292" class="sans col-val">President @ OMÜSİBER</text>
+
+  <text x="344" y="266" class="mono col-lbl">02 / PRODUCT</text>
+  <text x="344" y="292" class="sans col-val">CTO &amp; BizDev @ Pusulio (18+)</text>
+
+  <text x="664" y="266" class="mono col-lbl">03 / FOCUS</text>
+  <text x="664" y="292" class="sans col-val">Web Security · CTI · OSINT</text>
+</svg>

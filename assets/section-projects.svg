@@ -1,0 +1,48 @@
+<svg width="960" height="56" viewBox="0 0 960 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="secTitle">
+  <title id="secTitle">02 / 04 Projects — Public Repositories</title>
+
+  <defs>
+    <linearGradient id="railGlide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b86bff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#b86bff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#b86bff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="railClip">
+      <rect x="0" y="53" width="960" height="3" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    .idx { font-size: 28px; font-weight: 700; fill: #f3ecff; }
+    .tot { font-size: 14px; font-weight: 400; fill: #a395bf; }
+    .heading { font-size: 13.5px; font-weight: 500; letter-spacing: 0.08em; fill: #d8b4fe; }
+    .tag { font-size: 13px; letter-spacing: 0.04em; fill: #a395bf; }
+    .runner { animation: railRun 9s ease-in-out infinite; }
+    @keyframes railRun {
+      0% { transform: translateX(-160px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(960px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .runner {
+        animation: none;
+        transform: translateX(400px);
+        opacity: 0.55;
+      }
+    }
+  </style>
+
+  <rect x="0" y="0" width="960" height="56" rx="2" fill="#090612" />
+  <text x="4" y="36" class="mono idx">02</text>
+  <text x="42" y="36" class="mono tot">/04</text>
+  <text x="88" y="36" class="mono heading">PROJECTS // PUBLIC REPOSITORIES</text>
+
+  <rect x="678" y="14" width="64" height="26" rx="2" fill="#130d22" stroke="#311f54" stroke-width="1" /><text x="710.0" y="31.5" text-anchor="middle" class="mono tag">OSINT</text><rect x="750" y="14" width="48" height="26" rx="2" fill="#130d22" stroke="#311f54" stroke-width="1" /><text x="774.0" y="31.5" text-anchor="middle" class="mono tag">CTF</text><rect x="806" y="14" width="78" height="26" rx="2" fill="#130d22" stroke="#311f54" stroke-width="1" /><text x="845.0" y="31.5" text-anchor="middle" class="mono tag">WEB SEC</text><rect x="892" y="14" width="64" height="26" rx="2" fill="#130d22" stroke="#311f54" stroke-width="1" /><text x="924.0" y="31.5" text-anchor="middle" class="mono tag">TOOLS</text>
+
+  <line x1="0" y1="54.5" x2="960" y2="54.5" stroke="#311f54" stroke-width="1" />
+  <g clip-path="url(#railClip)" aria-hidden="true">
+    <rect class="runner" x="0" y="53.5" width="160" height="2" fill="url(#railGlide)" />
+  </g>
+</svg>
