@@ -1,0 +1,127 @@
+<svg width="960" height="176" viewBox="0 0 960 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Alperen Karaoğlu — Information Security Student &amp; Builder</title>
+  <desc id="bannerDesc">Minimal dark purple GitHub profile banner for Alperen Karaoğlu featuring focus areas, OMÜSİBER community role, and Pusulio.</desc>
+
+  <defs>
+    <linearGradient id="accentGlide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b86bff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#b86bff" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#d8b4fe" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#b86bff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="frameClip">
+      <rect x="0.5" y="0.5" width="959" height="175" rx="8" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .handle {
+      font-size: 13px;
+      font-weight: 500;
+      fill: #a395bf;
+      letter-spacing: 0.04em;
+    }
+    .title {
+      font-size: 34px;
+      font-weight: 700;
+      fill: #f3ecff;
+      letter-spacing: -0.025em;
+    }
+    .subtitle {
+      font-size: 15px;
+      font-weight: 400;
+      fill: #d8b4fe;
+      letter-spacing: 0.005em;
+    }
+    .label {
+      font-size: 12px;
+      font-weight: 500;
+      fill: #a395bf;
+      letter-spacing: 0.06em;
+    }
+    .value {
+      font-size: 13.5px;
+      font-weight: 500;
+      fill: #f3ecff;
+    }
+    .pulse-core {
+      animation: pulseCore 3.6s ease-in-out infinite;
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 3.6s ease-out infinite;
+    }
+    .glide-bar {
+      animation: glideAcross 7.5s ease-in-out infinite;
+    }
+
+    @keyframes pulseCore {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.55; }
+      70% { transform: scale(2.2); opacity: 0; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+    @keyframes glideAcross {
+      0% { transform: translateX(-240px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(980px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-core,
+      .pulse-ring,
+      .glide-bar {
+        animation: none;
+      }
+      .pulse-ring {
+        opacity: 0;
+      }
+      .glide-bar {
+        transform: translateX(370px);
+        opacity: 0.55;
+      }
+    }
+  </style>
+
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="959" height="175" rx="8" fill="#090612" stroke="#311f54" stroke-width="1" />
+
+  <!-- Subtle top edge accent glide -->
+  <g clip-path="url(#frameClip)">
+    <rect class="glide-bar" x="0" y="0" width="220" height="1.5" fill="url(#accentGlide)" />
+  </g>
+
+  <!-- Left: Identity -->
+  <circle class="pulse-ring" cx="48" cy="43.5" r="3.5" fill="#b86bff" />
+  <circle class="pulse-core" cx="48" cy="43.5" r="3.5" fill="#b86bff" />
+  <text x="62" y="48" class="mono handle">alperenkaraoglu</text>
+
+  <text x="44" y="96" class="sans title">Alperen Karaoğlu</text>
+  <text x="44" y="128" class="sans subtitle">Information Security Student · Builder</text>
+
+  <!-- Right: Clean structured spec panel -->
+  <rect x="556" y="26" width="360" height="124" rx="6" fill="#130d22" stroke="#23153d" stroke-width="1" />
+
+  <text x="576" y="57" class="mono label">FOCUS</text>
+  <text x="676" y="57" class="sans value">Web Security · CTI · OSINT</text>
+  <line x1="576" y1="71" x2="896" y2="71" stroke="#23153d" stroke-width="1" />
+
+  <text x="576" y="93" class="mono label">COMMUNITY</text>
+  <text x="676" y="93" class="sans value">OMÜSİBER</text>
+  <line x1="576" y1="107" x2="896" y2="107" stroke="#23153d" stroke-width="1" />
+
+  <text x="576" y="129" class="mono label">BUILDING</text>
+  <text x="676" y="129" class="sans value">Pusulio · Small Web Tools</text>
+</svg>
